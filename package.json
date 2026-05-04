@@ -1,0 +1,20 @@
+{
+  "name": "dwell-ai",
+  "version": "1.0.0",
+  "description": "Express backend for Dwell AI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "google-auth-library": "^10.6.2",
+    "google-spreadsheet": "^5.2.0"
+  }
+}
